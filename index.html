@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zhuoli Zhang — Profile</title>
+  <meta name="description" content="Zhuoli Zhang — Business Manager at The Floow, Sheffield." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="brand">ZZ</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Zhuoli Zhang</h1>
+        <p class="tagline">Business Manager at The Floow</p>
+        <p class="intro">
+          Business leader based in the Greater Sheffield Area, with nearly a
+          decade at The Floow spanning business development, account management
+          and joint ventures. PhD, Durham University.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="#experience">View experience</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <img class="avatar-img" src="profile.jpg" alt="Photo of Zhuoli Zhang" />
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <p>
+          I'm a business manager at The Floow, where I've spent over nine years
+          helping grow the business through development, key account management
+          and joint-venture partnerships.
+        </p>
+        <p>
+          I hold a PhD from Durham University and enjoy public speaking and
+          building lasting commercial relationships.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <h2 class="section-title">Experience</h2>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-meta">Feb 2024 — Present</div>
+          <div class="timeline-body">
+            <h3>Business Development Manager</h3>
+            <p class="org">The Floow · Sheffield, UK</p>
+            <p>Leading business development initiatives and new commercial
+              opportunities.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-meta">Oct 2017 — Present</div>
+          <div class="timeline-body">
+            <h3>Business Manager</h3>
+            <p class="org">The Floow · Sheffield, UK</p>
+            <p>Managing business operations and commercial growth.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-meta">Jan 2017 — Present</div>
+          <div class="timeline-body">
+            <h3>Joint Venture Account Manager</h3>
+            <p class="org">The Floow · Sheffield, UK</p>
+            <p>Managing joint-venture partner accounts and relationships.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section container">
+      <h2 class="section-title">Education</h2>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-meta">2011 — 2016</div>
+          <div class="timeline-body">
+            <h3>PhD</h3>
+            <p class="org">Durham University</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Skills</h2>
+      <ul class="skills">
+        <li>Public Speaking</li>
+        <li>Business Development</li>
+        <li>Account Management</li>
+        <li>Joint Ventures</li>
+        <li>Commercial Strategy</li>
+        <li>Stakeholder Management</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="contact-lead">
+        The best way to reach me is by email or LinkedIn.
+      </p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:dr.z.b.zhang@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/zhuolizhang-53186b11b" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Zhuoli Zhang. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
